@@ -1,0 +1,8 @@
+CENNIK RANG (kupisz w grze: /portfel)
+
+RANGA     30 DNI       NA ZAWSZE    GENERATORY  SPRZEDAŻ  DZIENNA   BONUSY
+Gracz     -            -            20          x1.0      1k        -
+VIP       9.99 vPLN    24.99 vPLN   35          x1.15     5k        /wb /czapka /kit
+SVIP      19.99 vPLN   49.99 vPLN   60          x1.3      15k       + /ec /nakarm
+MVP       29.99 vPLN   79.99 vPLN   100         x1.5      40k       + /ulecz /autosprzedaz
+LEGENDA   49.99 vPLN   129.99 vPLN  175         x1.75     100k      + /latanie

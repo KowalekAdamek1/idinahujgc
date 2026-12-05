@@ -1,0 +1,6 @@
+@everyone
+🚀 **START SERWERA GENCASH!**
+Wyspy, 9 poziomów generatorów, rangi i walka o tytuł najbogatszego.
+📌 IP: `TWOJE-IP.pl`
+📅 Start: DATA, GODZINA
+Pierwsze kroki po wejściu: `/is stworz` → `/generatory` → `/sprzedaj`

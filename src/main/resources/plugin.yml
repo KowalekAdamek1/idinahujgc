@@ -1,0 +1,189 @@
+name: GenCash
+version: 1.0.0
+main: pl.gencash.GenCash
+api-version: '1.21'
+commands:
+  farmy:
+    description: "Farmy"
+  motyki:
+    description: "Sklep z motykami"
+  poziom:
+    description: "Twój poziom"
+  motykaadm:
+    description: "Daj motykę"
+    usage: "/motykaadm <gracz> <3|5|7|9>"
+    permission: gencash.admin
+  dropadm:
+    description: "Ustawienia dropu"
+    usage: "/dropadm <lista | generator typ pole wartość | vpln parametr wartość | farma kwota>"
+    permission: gencash.admin
+  portfel:
+    description: "Portfel i sklep"
+    usage: "/portfel "
+  rangi:
+    description: "Sklep z rangami"
+    usage: "/rangi "
+  rangiadm:
+    description: "Zarządzanie rangami"
+    usage: "/rangiadm <nadaj|zabierz|info|lista> [gracz] [ranga] [czas]"
+    permission: gencash.admin
+  portfeladm:
+    description: "vPLN"
+    usage: "/portfeladm <dodaj|zabierz|ustaw> <gracz> <kwota>"
+    permission: gencash.admin
+  ekoadm:
+    description: "Kasa"
+    usage: "/ekoadm <dodaj|zabierz|ustaw> <gracz> <kwota>"
+    permission: gencash.admin
+  kasa:
+    description: "Stan konta"
+    usage: "/kasa [gracz]"
+  przelej:
+    description: "Przelew"
+    usage: "/przelej <gracz> <kwota>"
+  topka:
+    description: "Ranking"
+    usage: "/topka "
+  is:
+    description: "Wyspa"
+    usage: "/is "
+  generatory:
+    description: "Sklep z generatorami"
+    usage: "/generatory "
+  genadm:
+    description: "Admin generatorów"
+    usage: "/genadm <daj gracz typ [ilość] | event mnożnik czas | wyczysc gracz>"
+    permission: gencash.admin
+  sprzedaj:
+    description: "Sprzedaż urobku"
+    usage: "/sprzedaj [reka|wszystko]"
+  autosprzedaz:
+    description: "Autosprzedaż"
+    usage: "/autosprzedaz "
+    permission: gencash.autosprzedaz
+  ban:
+    description: "Ban"
+    usage: "/ban <gracz> [powód]"
+    permission: gencash.mod.ban
+  tempban:
+    description: "Ban czasowy"
+    usage: "/tempban <gracz> <czas> [powód]"
+    permission: gencash.mod.ban
+  unban:
+    description: "Odbanowanie"
+    usage: "/unban <gracz>"
+    permission: gencash.mod.unban
+  kick:
+    description: "Wyrzucenie"
+    usage: "/kick <gracz> [powód]"
+    permission: gencash.mod.kick
+  mute:
+    description: "Wyciszenie"
+    usage: "/mute <gracz> [czas] [powód]"
+    permission: gencash.mod.mute
+  unmute:
+    description: "Odciszenie"
+    usage: "/unmute <gracz>"
+    permission: gencash.mod.mute
+  warn:
+    description: "Ostrzeżenie"
+    usage: "/warn <gracz> [powód]"
+    permission: gencash.mod.warn
+  historia:
+    description: "Historia kar"
+    usage: "/historia <gracz>"
+    permission: gencash.mod.historia
+  podloz:
+    description: "Blok pod nogi"
+    usage: "/podloz "
+  spawn:
+    description: "Spawn"
+    usage: "/spawn "
+  setspawn:
+    description: "Ustaw spawn"
+    usage: "/setspawn "
+    permission: gencash.admin
+  latanie:
+    description: "Latanie"
+    usage: "/latanie "
+    permission: gencash.latanie
+  wb:
+    description: "Crafting"
+    usage: "/wb "
+    permission: gencash.wb
+  ec:
+    description: "Enderchest"
+    usage: "/ec "
+    permission: gencash.ec
+  ulecz:
+    description: "Leczenie"
+    usage: "/ulecz "
+    permission: gencash.ulecz
+  nakarm:
+    description: "Jedzenie"
+    usage: "/nakarm "
+    permission: gencash.nakarm
+  czapka:
+    description: "Przedmiot na głowę"
+    usage: "/czapka "
+    permission: gencash.czapka
+  kit:
+    description: "Kit"
+    usage: "/kit "
+    permission: gencash.kit
+  dzienna:
+    description: "Nagroda dzienna"
+    usage: "/dzienna "
+  pomoc:
+    description: "Lista komend"
+    usage: "/pomoc "
+  gencash:
+    description: "Admin pluginu"
+    usage: "/gencash <reload|zapisz|mapa>"
+    permission: gencash.admin
+permissions:
+  gencash.autosprzedaz:
+    default: op
+  gencash.czapka:
+    default: op
+  gencash.ec:
+    default: op
+  gencash.kit:
+    default: op
+  gencash.latanie:
+    default: op
+  gencash.mod.ban:
+    default: op
+  gencash.mod.historia:
+    default: op
+  gencash.mod.kick:
+    default: op
+  gencash.mod.mute:
+    default: op
+  gencash.mod.unban:
+    default: op
+  gencash.mod.warn:
+    default: op
+  gencash.nakarm:
+    default: op
+  gencash.ulecz:
+    default: op
+  gencash.wb:
+    default: op
+  gencash.admin:
+    default: op
+    children:
+      gencash.autosprzedaz: true
+      gencash.czapka: true
+      gencash.ec: true
+      gencash.kit: true
+      gencash.latanie: true
+      gencash.mod.ban: true
+      gencash.mod.historia: true
+      gencash.mod.kick: true
+      gencash.mod.mute: true
+      gencash.mod.unban: true
+      gencash.mod.warn: true
+      gencash.nakarm: true
+      gencash.ulecz: true
+      gencash.wb: true

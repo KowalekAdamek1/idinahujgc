@@ -1,0 +1,145 @@
+startowa-kasa: 500
+farma-zaplata: 3
+# szanse 0.01 = 1%; farma: za każdy zbiór, generator: raz na minutę dla gracza z generatorami
+vpln-drop:
+  farma-szansa: 0.002
+  generator-szansa: 0.01
+  kwota: 0.10
+  limit-dzienny: 3.0
+
+xp-na-poziom: 100
+farma-exp-minecraft: 0.5
+farma-odrost-sekundy: 45
+
+# x i z to środek farmy w świecie spawnu (zgodne z /gencash mapa)
+farmy:
+  pszenica:  {nazwa: "<yellow>Farma pszenicy",   ikona: WHEAT,       x: 62,  z: 0,   poziom: 1,  xp: 1, mnoznik: 1.0}
+  marchewki: {nazwa: "<gold>Farma marchewek",    ikona: CARROT,      x: -62, z: 0,   poziom: 5,  xp: 2, mnoznik: 1.5}
+  ziemniaki: {nazwa: "<#d9b26f>Farma ziemniaków", ikona: POTATO,     x: 0,   z: 62,  poziom: 10, xp: 3, mnoznik: 2.0}
+  buraki:    {nazwa: "<red>Farma buraków",       ikona: BEETROOT,    x: 0,   z: -62, poziom: 20, xp: 5, mnoznik: 3.0}
+  brodawki:  {nazwa: "<dark_red>Farma brodawek", ikona: NETHER_WART, x: 62,  z: 62,  poziom: 30, xp: 8, mnoznik: 5.0}
+
+# szansa = na jeden zamach (0.15 = 15%), kwota = ile vPLN daje trafienie
+motyki:
+  "3": {nazwa: "<green>Motyka 3x3",            material: IRON_HOE,      poziom: 3,  cena: 25000,    szansa: 0.15, kwota: 0.01}
+  "5": {nazwa: "<aqua>Motyka 5x5",             material: GOLDEN_HOE,    poziom: 8,  cena: 150000,   szansa: 0.30, kwota: 0.01}
+  "7": {nazwa: "<light_purple>Motyka 7x7",     material: DIAMOND_HOE,   poziom: 15, cena: 900000,   szansa: 0.45, kwota: 0.01}
+  "9": {nazwa: "<gold><bold>Motyka 9x9",       material: NETHERITE_HOE, poziom: 25, cena: 5000000,  szansa: 0.60, kwota: 0.01}
+sklep-www: "sklep.twojserwer.pl"
+generatory-tylko-na-wyspie: true
+max-przedmiotow-pod-generatorem: 256
+
+powitanie:
+  - ""
+  - "<gradient:#00ff87:#ffd700><bold>        ✦ G E N C A S H ✦</bold></gradient>"
+  - "<gray>  Witaj, <white>{gracz}</white>! Twoje imperium czeka."
+  - "<gray>  <yellow>/is</yellow> wyspa  <dark_gray>•</dark_gray>  <yellow>/generatory</yellow> zarobek"
+  - "<gray>  <yellow>/portfel</yellow> rangi  <dark_gray>•</dark_gray>  <yellow>/pomoc</yellow> komendy"
+  - ""
+
+ogloszenie-zakupu:
+  - "<dark_gray>▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+  - "<gradient:#ffd700:#ff00cc><bold>  ★ NOWY MAGNAT NA SERWERZE ★"
+  - "<gray>  <white>{gracz}</white> zdobył rangę {ranga}"
+  - "<gray>  Dziękujemy za wsparcie! <red>❤"
+  - "<dark_gray>▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+rangi:
+  gracz:
+    nazwa: "<gray>Gracz"
+    prefix: "<gray>"
+    waga: 0
+    limit-generatorow: 20
+    mnoznik: 1.0
+    dzienna: 1000
+    uprawnienia: []
+  vip:
+    nazwa: "<green><bold>VIP"
+    prefix: "<dark_gray>[<green>VIP<dark_gray>] <green>"
+    ikona: EMERALD
+    waga: 10
+    dziedziczy: gracz
+    cena-30dni: 9.99
+    cena-zawsze: 24.99
+    limit-generatorow: 35
+    mnoznik: 1.15
+    dzienna: 5000
+    opis: ["<gray>• 35 generatorów", "<gray>• sprzedaż x1.15", "<gray>• /wb /czapka /kit"]
+    uprawnienia: [gencash.wb, gencash.czapka, gencash.kit]
+  svip:
+    nazwa: "<aqua><bold>SVIP"
+    prefix: "<dark_gray>[<aqua>SVIP<dark_gray>] <aqua>"
+    ikona: DIAMOND
+    waga: 20
+    dziedziczy: vip
+    cena-30dni: 19.99
+    cena-zawsze: 49.99
+    limit-generatorow: 60
+    mnoznik: 1.3
+    dzienna: 15000
+    opis: ["<gray>• wszystko z VIP", "<gray>• 60 generatorów, x1.3", "<gray>• /ec /nakarm"]
+    uprawnienia: [gencash.ec, gencash.nakarm]
+  mvp:
+    nazwa: "<gold><bold>MVP"
+    prefix: "<dark_gray>[<gold>MVP<dark_gray>] <gold>"
+    ikona: GOLD_BLOCK
+    waga: 30
+    dziedziczy: svip
+    cena-30dni: 29.99
+    cena-zawsze: 79.99
+    limit-generatorow: 100
+    mnoznik: 1.5
+    dzienna: 40000
+    opis: ["<gray>• wszystko z SVIP", "<gray>• 100 generatorów, x1.5", "<gray>• /ulecz /autosprzedaz"]
+    uprawnienia: [gencash.ulecz, gencash.autosprzedaz]
+  legenda:
+    nazwa: "<gradient:#ff00cc:#ffd700><bold>LEGENDA</bold></gradient>"
+    prefix: "<dark_gray>[<gradient:#ff00cc:#ffd700>LEGENDA</gradient><dark_gray>] <light_purple>"
+    ikona: NETHER_STAR
+    waga: 40
+    dziedziczy: mvp
+    cena-30dni: 49.99
+    cena-zawsze: 129.99
+    limit-generatorow: 175
+    mnoznik: 1.75
+    dzienna: 100000
+    opis: ["<gray>• wszystko z MVP", "<gray>• 175 generatorów, x1.75", "<gray>• /latanie"]
+    uprawnienia: [gencash.latanie]
+  helper:
+    nazwa: "<blue>Helper"
+    prefix: "<dark_gray>[<blue>Helper<dark_gray>] <blue>"
+    waga: 50
+    limit-generatorow: 20
+    mnoznik: 1.0
+    dzienna: 1000
+    uprawnienia: [gencash.mod.kick, gencash.mod.mute, gencash.mod.warn, gencash.mod.historia]
+  moderator:
+    nazwa: "<dark_green>Moderator"
+    prefix: "<dark_gray>[<dark_green>MOD<dark_gray>] <dark_green>"
+    waga: 60
+    dziedziczy: helper
+    limit-generatorow: 20
+    mnoznik: 1.0
+    dzienna: 1000
+    uprawnienia: [gencash.mod.ban, gencash.mod.unban]
+  admin:
+    nazwa: "<red><bold>Admin"
+    prefix: "<dark_gray>[<red>ADMIN<dark_gray>] <red>"
+    waga: 100
+    dziedziczy: moderator
+    limit-generatorow: 500
+    mnoznik: 1.0
+    dzienna: 1000
+    uprawnienia: [gencash.admin, gencash.latanie, gencash.wb, gencash.ec, gencash.ulecz, gencash.nakarm, gencash.czapka]
+
+# czas = co ile sekund drop, cena = koszt generatora, wartosc = cena sprzedaży dropu
+generatory:
+  wegiel:   {nazwa: "<dark_gray>Węglowy",      blok: COAL_BLOCK,      drop: COAL,            cena: 500,      wartosc: 5,    czas: 10}
+  miedz:    {nazwa: "<#e07a45>Miedziany",      blok: COPPER_BLOCK,    drop: COPPER_INGOT,    cena: 2500,     wartosc: 18,   czas: 10}
+  zelazo:   {nazwa: "<white>Żelazny",          blok: IRON_BLOCK,      drop: IRON_INGOT,      cena: 10000,    wartosc: 60,   czas: 10}
+  zloto:    {nazwa: "<gold>Złoty",             blok: GOLD_BLOCK,      drop: GOLD_INGOT,      cena: 40000,    wartosc: 200,  czas: 10}
+  redstone: {nazwa: "<red>Redstonowy",         blok: REDSTONE_BLOCK,  drop: REDSTONE,        cena: 150000,   wartosc: 650,  czas: 10}
+  lapis:    {nazwa: "<blue>Lapisowy",          blok: LAPIS_BLOCK,     drop: LAPIS_LAZULI,    cena: 500000,   wartosc: 1900, czas: 10}
+  diament:  {nazwa: "<aqua>Diamentowy",        blok: DIAMOND_BLOCK,   drop: DIAMOND,         cena: 1750000,  wartosc: 6000, czas: 10}
+  szmaragd: {nazwa: "<green>Szmaragdowy",      blok: EMERALD_BLOCK,   drop: EMERALD,         cena: 6000000,  wartosc: 19000, czas: 10}
+  netheryt: {nazwa: "<dark_purple>Netherytowy", blok: NETHERITE_BLOCK, drop: NETHERITE_INGOT, cena: 22000000, wartosc: 65000, czas: 10}

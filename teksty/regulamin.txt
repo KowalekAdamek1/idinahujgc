@@ -1,0 +1,12 @@
+REGULAMIN SERWERA GENCASH
+
+1. Szanuj innych. Zakaz obrażania i nękania. (mute 1h – 7d)
+2. Zakaz spamu i reklam. (mute / ban)
+3. Zakaz cheatów, makr i wspomagaczy dających przewagę. (ban 14d – na zawsze)
+4. Wykorzystywanie błędów (np. duplikowanie) – zgłoś je administracji. (ban)
+5. Zakaz oszustw przy handlu. (ban 3d – 30d)
+6. Zakaz sprzedawania kasy i przedmiotów za prawdziwe pieniądze. (ban)
+7. Nie omijaj kar drugim kontem. (przedłużenie kary)
+8. Zakaz budowli obraźliwych lub celowo lagujących serwer.
+9. Nie udostępniaj konta i hasła nikomu.
+10. Odwołania od kar: kanał #odwolania na Discordzie.

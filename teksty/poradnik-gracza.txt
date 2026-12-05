@@ -1,0 +1,15 @@
+JAK ZACZĄĆ NA GENCASH
+
+1. /is stworz       – dostajesz wyspę i 3 generatory.
+2. Postaw generatory na wyspie. Urobek wypada nad nimi.
+3. Zbierz go i wpisz /sprzedaj.
+4. /generatory      – dokupuj kolejne.
+5. Kucnij + PPM na generatorze = ulepszenie (płacisz różnicę ceny).
+6. Kucnij + zniszcz = zabierasz generator.
+7. /dzienna codziennie, /is zapros <nick> żeby grać z ekipą.
+8. /podloz          – stawia trzymany blok pod nogami.
+9. Farmy na spawnie  – zbieraj dojrzałe uprawy, dostajesz kasę, sadzą się same.
+10. Drop vPLN       – z farm i za granie z generatorami (z dziennym limitem).
+11. /farmy           – nowe farmy od poziomu 5, 10, 20 i 30.
+12. /motyki          – motyki 3x3, 5x5, 7x7, 9x9 z szansą na vPLN.
+13. /poziom          – twój poziom i XP.

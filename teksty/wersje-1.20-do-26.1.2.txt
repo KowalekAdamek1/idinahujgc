@@ -1,0 +1,12 @@
+JAK WPUŚCIĆ GRACZY Z WERSJI 1.20 - 26.1.2
+
+1. Serwer: Paper 26.1.2 (wymaga Javy 25).
+2. Pobierz z hangar.papermc.io/ViaVersion:
+   - ViaVersion
+   - ViaBackwards   (to on wpuszcza starsze wersje)
+   Weź najnowsze wydania obsługujące 26.1.2.
+3. Wrzuć oba jary i GenCash do folderu plugins/.
+4. Uruchom ponownie serwer.
+5. Sprawdź wejście klientem 1.20 oraz 26.1.2.
+
+Uwaga: na starszych klientach nowsze bloki i przedmioty wyglądają jak zamienniki.
